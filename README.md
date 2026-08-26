@@ -23,7 +23,7 @@ Each LED is toggled independently in the main loop with its own delay:
 
 1. External:
 ```c
-HAL_GPIO_TogglePin(GPIOB, GPIO_PIN_0);   // External LED
+HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_0);   // External LED
 HAL_Delay(1000);
 ```
 2. Onboard:
