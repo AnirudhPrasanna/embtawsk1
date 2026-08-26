@@ -40,5 +40,3 @@ HAL_Delay(1000);
 3. Add the toggle + delay logic inside `USER CODE BEGIN WHILE` in `main.c`.
 4. Click **Build** (hammer icon), then **Run** (play icon) to flash over 
    the onboard ST-LINK.
-
-## Project Structure
